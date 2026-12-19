@@ -1,8 +1,9 @@
-553b263190182ce50270c78534bf221f *DESCRIPTION
+c46bdae8883d14388fc1f0144d62b66c *DESCRIPTION
 719f6c1d598f19acf1e61207b26bceb6 *LICENSE
 9bfd0e3164e3488b929870289e5f43e6 *NAMESPACE
-739ea082cc1988e54788af01fb43ae01 *R/cepiweek.R
-0c1fc36357b8db9539ad9cde2c5956e7 *README.md
-5aba680ce4dc6ebf2d7daf7bacf07dba *man/cepiweek.Rd
+78fe5e02504d7e696b4dd070abab4047 *NEWS.md
+b394b0f3f43a1c29348e73673e895a18 *R/cepiweek.R
+35223ad44686a4b33307fe95478a51db *README.md
+e0c719f87d8ed2700da8b04c2f9887c1 *man/cepiweek.Rd
 b6b3f39b6a15e1d8f1985210d5184f14 *tests/testthat.R
-fd601bb5537ab1eabd6b37e186f653a5 *tests/testthat/test-cepiweek.R
+565b3b56252ff4c73ad9df6a0176d425 *tests/testthat/test-cepiweek.R
